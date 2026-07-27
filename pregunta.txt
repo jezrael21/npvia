@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Pregunta importante</title>
+<style>
+    body {
+        text-align: center;
+        font-family: Arial, sans-serif;
+        margin-top: 100px;
+        background-color: #ffe6f0;
+    }
+
+    h1 {
+        color: #ff4d88;
+    }
+
+    button {
+        padding: 10px 20px;
+        font-size: 18px;
+        margin: 10px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+
+    #si {
+        background-color: #4CAF50;
+        color: white;
+    }
+
+    #no {
+        background-color: #ff4d4d;
+        color: white;
+        position: absolute;
+    }
+</style>
+</head>
+<body>
+
+<h1>¿Quiere ir a chingal bella dama? 💖</h1>
+
+<button id="si" onclick="aceptar()">Sí nene 😍</button>
+<button id="no" onmouseover="mover()">No ctm😒</button>
+
+<script>
+function mover() {
+    let x = Math.random() * window.innerWidth - 100;
+    let y = Math.random() * window.innerHeight - 50;
+
+    document.getElementById("no").style.left = x + "px";
+    document.getElementById("no").style.top = y + "px";
+}
+
+function aceptar() {
+    document.body.innerHTML = "<h1>sabia que dirias que si mor😘💖</h1>";
+}
+</script>
+
+</body>
+</html>
